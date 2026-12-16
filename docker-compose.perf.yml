@@ -1,0 +1,15 @@
+# Compose override for staging or a controlled capacity-testing window.
+# Does NOT modify production gateway/kong.yml or docker-compose.yml.
+#
+# Enable perf gateway config:
+#   docker compose -f docker-compose.yml -f docker-compose.perf.yml up -d gateway
+#
+# Restore production 120 req/min gateway config immediately after testing:
+#   docker compose up -d gateway
+
+services:
+  gateway:
+    environment:
+      KONG_DECLARATIVE_CONFIG: /etc/kong/kong.perf.yml
+    volumes:
+      - ./gateway/kong.perf.yml:/etc/kong/kong.perf.yml:ro
