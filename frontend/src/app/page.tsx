@@ -51,7 +51,7 @@ export default function HomePage() {
 
             <p className="text-zinc-400 text-lg sm:text-xl max-w-xl mx-auto mb-10
               leading-relaxed font-light">
-              A peer-to-peer freelance marketplace. Post work, bid on tasks, and get paid — all in LKR.
+              A peer-to-peer freelance marketplace. Post work, bid on tasks, and get paid - all in LKR.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -103,7 +103,7 @@ export default function HomePage() {
               </div>
               <h3 className="text-white font-semibold mb-2">Post any task</h3>
               <p className="text-zinc-500 text-sm leading-relaxed">
-                Design, coding, tutoring, research — post tasks and receive bids
+                Design, coding, tutoring, research - post tasks and receive bids
                 from verified students within hours.
               </p>
             </div>
@@ -148,7 +148,7 @@ export default function HomePage() {
               <h3 className="text-white font-semibold mb-2">Build your portfolio</h3>
               <p className="text-zinc-500 text-sm leading-relaxed">
                 Every completed task is logged to your profile with skill tags
-                and ratings — real work proof for internship applications.
+                and ratings - real work proof for internship applications.
               </p>
             </div>
 
